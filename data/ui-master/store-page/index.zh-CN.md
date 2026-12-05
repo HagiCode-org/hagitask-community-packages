@@ -30,7 +30,7 @@ UI Master 适合那些不希望 UI 请求只从一段自由描述开始，而是
 
 ### 场景感知执行
 
-task preset 可以绑定 scene provider，让 hero 选择和执行 framing 保持一致。
+task preset 可以绑定 scene provider，让 agent 选择和执行 framing 保持一致。
 
 ### 可控的仓库范围
 

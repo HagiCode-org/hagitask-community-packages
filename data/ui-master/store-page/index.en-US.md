@@ -30,7 +30,7 @@ Users select an explicit UI command before dispatch, which gives the task preset
 
 ### Scene-aware execution
 
-The task preset can bind to a scene provider so hero selection and execution framing stay consistent with the UI Master operating model.
+The task preset can bind to a scene provider so agent selection and execution framing stay consistent with the UI Master operating model.
 
 ### Controlled repository scope
 
