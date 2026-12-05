@@ -2,7 +2,7 @@
 locale: en-US
 slug: openspec-spec-compress
 title: OpenSpec Spec Compress
-summary: A bundled OpenSpec maintenance preset that turns the documented spec-compression workflow into a reusable, non-interactive task entry.
+summary: A bundled OpenSpec maintenance preset that turns the documented spec-compression workflow into a reusable, goal-driven task that runs without interactive prompts.
 eyebrow: Task Preset Store
 status: experimental
 tags:

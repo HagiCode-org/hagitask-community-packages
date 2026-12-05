@@ -2,7 +2,7 @@
 locale: zh-CN
 slug: openspec-spec-compress
 title: OpenSpec Spec Compress
-summary: 一个内置的 OpenSpec 维护 preset，把文档化的 spec 压缩流程收敛成可复用、默认非交互的任务入口。
+summary: 一个内置的 OpenSpec 维护 preset，把文档化的 spec 压缩流程变成可复用、目标驱动、无需交互的任务。
 eyebrow: Task Preset Store
 status: experimental
 tags:
