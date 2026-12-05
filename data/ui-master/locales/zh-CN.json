@@ -63,6 +63,7 @@
       "onboard": { "description": "改善首次使用理解、空状态和引导流程。" },
       "optimize": { "description": "优化性能、响应性和交互效率。" },
       "polish": { "description": "让 UI 更锋利、更完整、更接近生产级成品。" },
+      "init": { "description": "把用户、产品目的和约束等长期有效的产品上下文沉淀到 PRODUCT.md,再开始设计工作。" },
       "document": { "description": "抽取可复用的界面指导、tokens 或文档化决策。" },
       "extract": { "description": "从当前 UI 中抽出设计模式或可复用组件。" },
       "live": { "description": "针对正在运行的界面做现场迭代调优。" },

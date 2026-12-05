@@ -71,5 +71,11 @@
       "systemTemplate": "./templates/zh-CN/system.md",
       "userTemplate": "./templates/zh-CN/user.hbs"
     }
+  },
+  "commandSystemPrompts": {
+    "init": {
+      "en-US": "./templates/en-US/commands/init.md",
+      "zh-CN": "./templates/zh-CN/commands/init.md"
+    }
   }
 }

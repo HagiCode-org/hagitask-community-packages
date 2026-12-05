@@ -256,6 +256,17 @@
       "preludeTemplate": "/impeccable {commandId} {uiMasterDescription}"
     },
     {
+      "id": "init",
+      "groupId": "build",
+      "label": "init",
+      "skill": "impeccable",
+      "description": {
+        "key": "commands.items.init.description"
+      },
+      "docsSlug": "init",
+      "preludeTemplate": "/impeccable {commandId} {uiMasterDescription}"
+    },
+    {
       "id": "document",
       "groupId": "build",
       "label": "document",

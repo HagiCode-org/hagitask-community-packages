@@ -63,6 +63,7 @@
       "onboard": { "description": "Improve first-run understanding, empty states, and guided setup moments." },
       "optimize": { "description": "Optimize performance, responsiveness, and interaction efficiency." },
       "polish": { "description": "Refine the UI for a sharper, more finished production feel." },
+      "init": { "description": "Capture durable product context (users, purpose, constraints) in PRODUCT.md before design work." },
       "document": { "description": "Extract reusable interface guidance, tokens, or documentation-ready decisions." },
       "extract": { "description": "Pull design patterns or reusable components out of the current UI." },
       "live": { "description": "Tune the interface for live iteration in an actively running surface." },
