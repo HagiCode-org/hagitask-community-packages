@@ -26,6 +26,7 @@ data/<taskId>/
     templates/<locale>/
       system.md
       user.hbs
+      commands/*.md              # optional, used by some packages
   locales/
     en-US.json
     zh-CN.json
@@ -59,8 +60,12 @@ https://tasks.hagicode.com/schemas/task-preset-plugin/<schema>.schema.json
 
 ## Validate locally
 
+Requires Node.js 24 or newer. CI runs the same checks as below, so run them locally before opening a
+Pull Request:
+
 ```bash
 pnpm install
+pnpm run check:registry
 pnpm run validate
 ```
 
