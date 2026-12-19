@@ -20,6 +20,7 @@ data/<taskId>/
   frontend/
     panel.json
     commands.json                # optional
+    icons/*.avif                 # optional, referenced by commands.json
   backend/
     task-preset.json
     prompts.json

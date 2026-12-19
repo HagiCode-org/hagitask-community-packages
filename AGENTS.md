@@ -24,7 +24,7 @@ pnpm test
 
 Fix validator diagnostics in the authored package; do not relax schemas or patch generated output.
 
-Node.js 24+ is required (`engines`; CI runs Node 24). `.github/workflows/validate-community-packages.yml` runs `pnpm install`, `pnpm run check:registry`, `pnpm run validate`, and `pnpm test` (`test/validate.test.mjs`); it runs for pull requests and pushes to `main` (job `validate-packages`); keep local runs equivalent. `validate` is `hagitask validate .` from the pinned `@hagicode/hagitask` devDependency.
+Node.js 24+ is required (`engines`; CI runs Node 24). `.github/workflows/validate-community-packages.yml` runs `pnpm install --frozen-lockfile` and fails if `pnpm-lock.yaml` changes, then `pnpm run check:registry`, `pnpm run validate`, and `pnpm test` (`test/validate.test.mjs`); it runs for pull requests and pushes to `main` (job `validate-packages`); keep local runs equivalent. `validate` is `hagitask validate .` from the pinned `@hagicode/hagitask` devDependency.
 
 ## Conventions
 
@@ -38,6 +38,8 @@ Node.js 24+ is required (`engines`; CI runs Node 24). `.github/workflows/validat
 ## Deployment
 
 The site build shallow-clones the exact commit recorded in `community-packages.commit`. A successful site deployment publishes the catalog and package archives; package changes must pass local validation before they are promoted. Do not manually change the commit marker or publish artifacts.
+
+`.gitea/workflows/sync-main.yml` (on the NAS Gitea) fast-forwards GitHub `main` to this repository's `main` on push and every 30 minutes. It never force-pushes or mirrors; a diverged GitHub `main` fails the run instead of being overwritten. Do not work around a failed sync with a force push.
 
 ## Publish Preparation
 
