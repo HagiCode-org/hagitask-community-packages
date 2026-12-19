@@ -50,6 +50,7 @@
       "id": "craft",
       "groupId": "build",
       "label": "craft",
+      "icon": "frontend/icons/craft.avif",
       "skill": "impeccable",
       "description": {
         "key": "commands.items.craft.description"
@@ -61,6 +62,7 @@
       "id": "shape",
       "groupId": "build",
       "label": "shape",
+      "icon": "frontend/icons/shape.avif",
       "skill": "impeccable",
       "description": {
         "key": "commands.items.shape.description"
@@ -72,6 +74,7 @@
       "id": "audit",
       "groupId": "evaluate",
       "label": "audit",
+      "icon": "frontend/icons/audit.avif",
       "skill": "impeccable",
       "description": {
         "key": "commands.items.audit.description"
@@ -83,6 +86,7 @@
       "id": "critique",
       "groupId": "evaluate",
       "label": "critique",
+      "icon": "frontend/icons/critique.avif",
       "skill": "impeccable",
       "description": {
         "key": "commands.items.critique.description"
@@ -94,6 +98,7 @@
       "id": "polish",
       "groupId": "refine",
       "label": "polish",
+      "icon": "frontend/icons/polish.avif",
       "skill": "impeccable",
       "description": {
         "key": "commands.items.polish.description"
@@ -105,6 +110,7 @@
       "id": "bolder",
       "groupId": "refine",
       "label": "bolder",
+      "icon": "frontend/icons/bolder.avif",
       "skill": "impeccable",
       "description": {
         "key": "commands.items.bolder.description"
@@ -116,6 +122,7 @@
       "id": "quieter",
       "groupId": "refine",
       "label": "quieter",
+      "icon": "frontend/icons/quieter.avif",
       "skill": "impeccable",
       "description": {
         "key": "commands.items.quieter.description"
@@ -127,6 +134,7 @@
       "id": "distill",
       "groupId": "refine",
       "label": "distill",
+      "icon": "frontend/icons/distill.avif",
       "skill": "impeccable",
       "description": {
         "key": "commands.items.distill.description"
@@ -138,6 +146,7 @@
       "id": "animate",
       "groupId": "enhance",
       "label": "animate",
+      "icon": "frontend/icons/animate.avif",
       "skill": "impeccable",
       "description": {
         "key": "commands.items.animate.description"
@@ -149,6 +158,7 @@
       "id": "colorize",
       "groupId": "enhance",
       "label": "colorize",
+      "icon": "frontend/icons/colorize.avif",
       "skill": "impeccable",
       "description": {
         "key": "commands.items.colorize.description"
@@ -160,6 +170,7 @@
       "id": "typeset",
       "groupId": "enhance",
       "label": "typeset",
+      "icon": "frontend/icons/typeset.avif",
       "skill": "impeccable",
       "description": {
         "key": "commands.items.typeset.description"
@@ -171,6 +182,7 @@
       "id": "layout",
       "groupId": "enhance",
       "label": "layout",
+      "icon": "frontend/icons/layout.avif",
       "skill": "impeccable",
       "description": {
         "key": "commands.items.layout.description"
@@ -182,6 +194,7 @@
       "id": "delight",
       "groupId": "enhance",
       "label": "delight",
+      "icon": "frontend/icons/delight.avif",
       "skill": "impeccable",
       "description": {
         "key": "commands.items.delight.description"
@@ -193,6 +206,7 @@
       "id": "overdrive",
       "groupId": "enhance",
       "label": "overdrive",
+      "icon": "frontend/icons/overdrive.avif",
       "skill": "impeccable",
       "description": {
         "key": "commands.items.overdrive.description"
@@ -204,6 +218,7 @@
       "id": "clarify",
       "groupId": "fix",
       "label": "clarify",
+      "icon": "frontend/icons/clarify.avif",
       "skill": "impeccable",
       "description": {
         "key": "commands.items.clarify.description"
@@ -215,6 +230,7 @@
       "id": "adapt",
       "groupId": "fix",
       "label": "adapt",
+      "icon": "frontend/icons/adapt.avif",
       "skill": "impeccable",
       "description": {
         "key": "commands.items.adapt.description"
@@ -226,6 +242,7 @@
       "id": "onboard",
       "groupId": "refine",
       "label": "onboard",
+      "icon": "frontend/icons/onboard.avif",
       "skill": "impeccable",
       "description": {
         "key": "commands.items.onboard.description"
@@ -237,6 +254,7 @@
       "id": "optimize",
       "groupId": "fix",
       "label": "optimize",
+      "icon": "frontend/icons/optimize.avif",
       "skill": "impeccable",
       "description": {
         "key": "commands.items.optimize.description"
@@ -248,6 +266,7 @@
       "id": "harden",
       "groupId": "refine",
       "label": "harden",
+      "icon": "frontend/icons/harden.avif",
       "skill": "impeccable",
       "description": {
         "key": "commands.items.harden.description"
@@ -259,6 +278,7 @@
       "id": "init",
       "groupId": "build",
       "label": "init",
+      "icon": "frontend/icons/init.avif",
       "skill": "impeccable",
       "description": {
         "key": "commands.items.init.description"
@@ -270,6 +290,7 @@
       "id": "document",
       "groupId": "build",
       "label": "document",
+      "icon": "frontend/icons/document.avif",
       "skill": "impeccable",
       "description": {
         "key": "commands.items.document.description"
@@ -281,6 +302,7 @@
       "id": "extract",
       "groupId": "build",
       "label": "extract",
+      "icon": "frontend/icons/extract.avif",
       "skill": "impeccable",
       "description": {
         "key": "commands.items.extract.description"
@@ -292,6 +314,7 @@
       "id": "live",
       "groupId": "iterate",
       "label": "live",
+      "icon": "frontend/icons/live.avif",
       "skill": "impeccable",
       "description": {
         "key": "commands.items.live.description"
@@ -303,6 +326,7 @@
       "id": "teach",
       "groupId": "build",
       "label": "teach",
+      "icon": "frontend/icons/teach.avif",
       "skill": "impeccable",
       "description": {
         "key": "commands.items.teach.description"
