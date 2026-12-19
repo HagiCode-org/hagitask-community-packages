@@ -15,6 +15,7 @@
       "id": "goal",
       "groupId": "goal",
       "label": "goal",
+      "icon": "frontend/icons/goal.avif",
       "description": {
         "key": "commands.items.goal.description"
       },
