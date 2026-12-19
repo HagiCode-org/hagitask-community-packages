@@ -27,6 +27,7 @@
       "id": "general",
       "groupId": "research",
       "label": "general",
+      "icon": "frontend/icons/general.avif",
       "skill": "last30days",
       "description": {
         "key": "commands.items.general.description"
@@ -37,6 +38,7 @@
       "id": "comparison",
       "groupId": "research",
       "label": "comparison",
+      "icon": "frontend/icons/comparison.avif",
       "skill": "last30days",
       "description": {
         "key": "commands.items.comparison.description"
@@ -47,6 +49,7 @@
       "id": "competitors",
       "groupId": "discovery",
       "label": "competitors",
+      "icon": "frontend/icons/competitors.avif",
       "skill": "last30days",
       "description": {
         "key": "commands.items.competitors.description"
@@ -57,6 +60,7 @@
       "id": "prompting",
       "groupId": "applied",
       "label": "prompting",
+      "icon": "frontend/icons/prompting.avif",
       "skill": "last30days",
       "description": {
         "key": "commands.items.prompting.description"
